@@ -16,3 +16,7 @@ Open Project-Horizon.code-workspace in VS Code and run the Preview Project Horiz
 ## Publishing
 
 This is a static Vercel site with no build or install step. Production tracks main. The GitHub repository is private. The production URL and its Word download are public. Search indexing is discouraged through metadata and response headers, which do not provide access control.
+
+## Scenario model
+
+The Scenario lab in scenarios.js uses 2,800 monthly visits from the brief. All other defaults are examples. Added monthly contribution equals added bookings × win rate × gross profit per job minus incremental spend. Values are held in memory only. The break-even lift is rounded up to the next 0.01 percentage point. Use Print decision brief for a local copy.

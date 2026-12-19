@@ -819,3 +819,405 @@ button:disabled {
     font-size: 1.46rem;
   }
 }
+.launch,
+.key,
+.totals {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.launch {
+  margin-top: 20px;
+}
+.launch a.primary {
+  text-decoration: none;
+  background: var(--t);
+}
+.launch .primary:hover {
+  background: var(--n);
+}
+.lab {
+  display: grid;
+  grid-template-columns: minmax(350px, 0.85fr) 1.5fr;
+  align-items: start;
+  gap: 22px;
+}
+.field {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 13px 0;
+}
+.field label {
+  font-size: 0.92rem;
+}
+.field output {
+  background: var(--p);
+  color: #00605a;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.field input {
+  grid-column: 1/-1;
+  width: 100%;
+  margin: 3px 0;
+  cursor: pointer;
+  accent-color: var(--t);
+}
+.controls .eyebrow {
+  margin-top: 22px;
+}
+.controls .eyebrow:not(:first-of-type) {
+  padding-top: 15px;
+  border-top: 1px solid var(--l);
+}
+.verdict {
+  background: linear-gradient(120deg, #102c49, #153f53);
+  padding: 26px;
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px #17364c11;
+}
+.verdict .eyebrow {
+  color: #8de1d3;
+}
+.verdict h2 {
+  margin: 10px 0 20px;
+  font-size: 1.9rem;
+}
+.verdict p {
+  color: #e3f2f2;
+  margin-top: 14px;
+}
+.totals {
+  padding: 14px 0;
+  border-block: 1px solid #ffffff35;
+  gap: 0;
+}
+.totals > div {
+  width: 50%;
+  font-size: 0.9rem;
+  color: #d7e7ef;
+}
+.totals strong {
+  display: block;
+  font:
+    2.2rem Georgia,
+    serif;
+  color: white;
+  letter-spacing: -0.04em;
+  margin-top: 3px;
+}
+.totals > div:first-child strong {
+  color: #9aefe2;
+}
+.key {
+  font-size: 0.9rem;
+  font-weight: 600;
+  gap: 12px;
+}
+.key span:before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--t);
+  margin-right: 7px;
+}
+.key span + span:before {
+  background: #607f9b;
+}
+.barpair {
+  margin-top: 14px;
+  font-size: 0.9rem;
+}
+.barpair > div {
+  display: grid;
+  grid-template-columns: 1fr 88px;
+  align-items: center;
+  gap: 12px;
+  text-align: right;
+  line-height: 1.38;
+}
+.barpair i {
+  background: var(--b);
+  height: 10px;
+  border-radius: 3px;
+}
+.barpair u {
+  height: 100%;
+  display: block;
+  background: var(--t);
+  border-radius: 3px;
+  transition: width 0.18s ease;
+}
+.barpair div + div u {
+  background: #607f9b;
+}
+.barpair small {
+  float: right;
+  color: var(--s);
+  font-size: 0.85rem;
+}
+.barpair strong {
+  font-weight: 500;
+}
+.modelactions {
+  margin-top: 16px;
+}
+.printonly {
+  display: none;
+}
+#duel {
+  margin-bottom: 20px;
+}
+.duelgrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 32px;
+}
+.takeaway {
+  background: #e9f4f5;
+  border-radius: 10px;
+  padding: 24px;
+}
+.takeaway h2 {
+  margin-top: 10px;
+}
+.takeaway p {
+  margin-top: 14px;
+}
+.takeaway .tags {
+  margin-top: 18px;
+}
+.accent {
+  color: var(--t);
+}
+#opponent {
+  appearance: none;
+  font-size: 0.94rem;
+  padding: 10px 36px 10px 14px;
+  background: white
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m4 7 6 6 6-6' fill='none' stroke='%2300766f' stroke-width='2'/%3E%3C/svg%3E")
+    right 10px center / 16px no-repeat;
+  border-radius: 7px;
+  border: 1px solid #b3c6d0;
+  max-width: 100%;
+}
+@media (min-width: 901px) and (max-width: 1140px) {
+  .top .download span {
+    display: none;
+  }
+  nav {
+    gap: 14px;
+  }
+  nav a {
+    font-size: 0.85rem;
+  }
+  .top {
+    gap: 10px;
+  }
+  .brand {
+    font-size: 1.32rem;
+  }
+}
+@media (max-width: 900px) {
+  .lab,
+  .duelgrid {
+    grid-template-columns: 1fr;
+  }
+  .lab {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .lab .live {
+    display: contents;
+  }
+  .lab .verdict {
+    order: -1;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding: 13px 16px;
+  }
+  .lab .controls,
+  .live .panel {
+    width: 100%;
+  }
+  .verdict h2 {
+    font-size: 1.36rem;
+    margin: 4px 0 9px;
+  }
+  .totals strong {
+    font-size: 1.6rem;
+  }
+  .totals {
+    padding: 5px 0;
+  }
+  .verdict p {
+    font-size: 0.85rem;
+    margin-top: 6px;
+  }
+  .field input {
+    scroll-margin-top: 210px;
+  }
+  .duelgrid {
+    gap: 14px;
+  }
+  .takeaway {
+    padding: 18px;
+  }
+}
+@media (max-width: 600px) {
+  nav {
+    gap: 16px;
+    justify-content: flex-start;
+    scrollbar-width: thin;
+  }
+  nav a {
+    font-size: 0.83rem;
+  }
+  .launch {
+    gap: 11px;
+    margin-top: 15px;
+  }
+  .launch a,
+  .launch .link {
+    font-size: 0.83rem;
+  }
+  .hero {
+    padding-bottom: 115px;
+  }
+  .hero:before {
+    background: linear-gradient(#ebf4f6 66%, transparent 90%);
+  }
+  .lab .verdict .eyebrow {
+    display: none;
+  }
+  .lab .verdict {
+    padding: 12px;
+  }
+  .verdict h2 {
+    font-size: 1.22rem;
+  }
+  .totals > div {
+    font-size: 0.81rem;
+  }
+  .totals strong {
+    font-size: 1.4rem;
+  }
+  .field label {
+    font-size: 0.88rem;
+  }
+  .field input {
+    height: 24px;
+  }
+  .launch .primary {
+    padding: 9px;
+  }
+  .launch a.link {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bar u,
+  .duelgrid u {
+    transform-origin: left;
+    animation: grow 0.4s ease both;
+  }
+  dialog[open],
+  .takeaway {
+    animation: enter 0.2s ease both;
+  }
+  @keyframes grow {
+    from {
+      transform: scaleX(0);
+    }
+  }
+  @keyframes enter {
+    from {
+      opacity: 0;
+      transform: translateY(5px);
+    }
+  }
+}
+@media print {
+  body:has(.lab) {
+    background: white;
+    font-size: 10pt;
+  }
+  body:has(.lab) :is(header, .controls, .modelactions, details) {
+    display: none;
+  }
+  body:has(.lab) .printonly {
+    display: block;
+    columns: 2;
+    font-size: 10pt;
+    margin-top: 10px;
+  }
+  .printonly h2,
+  .printonly p {
+    column-span: all;
+    margin: 8px 0;
+  }
+  body:has(.lab) .wrap {
+    width: 100%;
+  }
+  .lab,
+  .lab .live {
+    display: block;
+  }
+  .lab .verdict {
+    position: static;
+    background: white;
+    padding: 10px 0;
+  }
+  .lab .verdict * {
+    color: #102c49 !important;
+  }
+  .lab .panel {
+    padding: 12px;
+  }
+  .lab .panel .sub {
+    margin-bottom: 5px;
+  }
+  .barpair {
+    margin-top: 4px;
+  }
+  .barpair u,
+  .barpair i,
+  .key span {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .lab .tint {
+    padding: 5px;
+    margin-top: 7px;
+  }
+  .lab .tint p {
+    margin-top: 1px;
+    font-size: 10pt;
+  }
+  body:has(.lab) .intro {
+    padding: 0;
+  }
+  body:has(.lab) h1 {
+    font-size: 22pt;
+  }
+  body:has(.lab) h2 {
+    font-size: 14pt;
+  }
+  body:has(.lab) footer {
+    padding: 10px 0;
+  }
+  body:has(.lab) .totals {
+    padding: 0;
+  }
+}

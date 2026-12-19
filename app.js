@@ -99,7 +99,7 @@ let metric = 1,
   sort = 1,
   filter = "All";
 function brief() {
-  main.innerHTML = `<section class="hero">${tag("Hillandale Advisors &nbsp; / &nbsp; Charlotte, NC")}<h1>Turn more visits into <br>booked inspections.</h1><p>Horizon Roofing & Restoration ranks third for organic traffic but last for Google reviews. Build trust and simplify booking before increasing ad spend.</p></section>
+  main.innerHTML = `<section class="hero">${tag("Hillandale Advisors &nbsp; / &nbsp; Charlotte, NC")}<h1>Turn more visits into <br>booked inspections.</h1><p>Horizon Roofing & Restoration ranks third for organic traffic but last for Google reviews. Build trust and simplify booking before increasing ad spend.</p><div class="launch"><a class="primary" href="#lab">Test a growth scenario</a><a class="link" href="#peers">Compare competitors</a></div></section>
  ${stats([
    ["Monthly organic visits", "2,800", "3rd of 9 tracked firms"],
    ["Google reviews", "254", "11th of 11 firms"],
@@ -176,7 +176,8 @@ function competitors() {
       "Competitor explorer",
       "Select a firm to review the evidence behind its figures, see practices Horizon could test and open the original public sources.",
     ) +
-    '<section class="panel"><div class="row toolbar"><h2>Market comparison</h2><div class="tags" id="sorts"></div></div><div class="tablewrap"><table><thead><tr><th>Company</th><th>Google rating</th><th>Reviews</th><th>Visits / month</th><th>Keywords</th></tr></thead><tbody id="table"></tbody></table></div><p class="caption">Management snapshot · M-1. Sorted highest first. Missing estimates are excluded from search ranks. Profiles from 21 Roofing Group onward in the original report had lighter coverage.</p></section>';
+    '<section class="panel" id="duel"></section><section class="panel"><div class="row toolbar"><h2>Market comparison</h2><div class="tags" id="sorts"></div></div><div class="tablewrap"><table><thead><tr><th>Company</th><th>Google rating</th><th>Reviews</th><th>Visits / month</th><th>Keywords</th></tr></thead><tbody id="table"></tbody></table></div><p class="caption">Management snapshot · M-1. Sorted highest first. Missing estimates are excluded from search ranks. Profiles from 21 Roofing Group onward in the original report had lighter coverage.</p></section>';
+  duel();
   compare();
 }
 function compare() {
@@ -327,7 +328,7 @@ function sources() {
 }
 function route() {
   modal.close();
-  const pages = { brief, peers: competitors, plan, sources },
+  const pages = { brief, peers: competitors, lab, plan, sources },
     id = location.hash.slice(1);
   const key = Object.hasOwn(pages, id) ? id : "brief";
   document.querySelectorAll("nav a").forEach((a) => {
